@@ -1,0 +1,37 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "TrabalhoAPI",
+    "description": "",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/auth": {
+      "get": {
+        "summary": "GET Auth",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "GET_Auth"
+      }
+    },
+    "/api/products": {
+      "get": {
+        "summary": "GET Products",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "GET_Products"
+      }
+    }
+  },
+  "servers": [
+    {
+      "url": "http://localhost:3000"
+    }
+  ]
+}
